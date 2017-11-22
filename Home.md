@@ -1,0 +1,2 @@
+Welcome to the EeazyFW wiki!
+So.. I try to create web application that manage workflow in simple case . Initial i implement by jquery to control document flow but everything just is start state but u must see in soon. something cool is comming
